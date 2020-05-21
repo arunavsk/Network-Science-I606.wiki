@@ -6,3 +6,15 @@
 
 * How neural networks are used for graph representation learning?
 -- We pass the data through a neural network to predict node labels in a semi-supervised manner. By backpropagation we update the weights of the NN and in doing so we have a network where the activations can be used as features of the nodes
+
+* What is word2vec? How does it work?
+
+* What is node2vec?
+
+* What is metapath2vec? How is it different from other random walk based embedding technique?
+
+* What are possible drawbacks of shallow embedding techniques?
+
+* What is GraphSAGE? How is it different?
+
+* What are the steps for GraphSAGE?
