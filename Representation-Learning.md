@@ -18,3 +18,5 @@
 * What is GraphSAGE? How is it different?
 
 * What are the steps for GraphSAGE?
+
+* What are the limitations of conventional GNNs?
