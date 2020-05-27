@@ -20,3 +20,6 @@
 * What are the steps for GraphSAGE?
 
 * What are the limitations of conventional GNNs?
+
+* What is the difference between strongly connected and weakly connected components of a graph?
+-- Strongly connected component is mostly defined for directed graphs, where it is possible to reach every vertex from every other vertex. On the other hand, a weakly connected component is defined for undirected graph where every node is connected somehow regardless of direction.
